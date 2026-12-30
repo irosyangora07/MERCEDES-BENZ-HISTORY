@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The history of Mercedes-Benz</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F8FA;--ink:#102030;--mute:#4b5d6d;--line:#d3dee7;--accent:#155e85;--card:#e9f0f5;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1822;--ink:#e8eff5;--mute:#a3b4c3;--line:#2a3b4b;--accent:#7cc4e4;--card:#152330;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:72rem;margin:auto;padding:0 1.5rem}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.12}
+h1{font-size:clamp(2.75rem,8vw,5.5rem);max-width:12ch}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1.25rem}
+h3{font-size:1.6rem;margin-bottom:.75rem}
+p{max-width:65ch;color:var(--mute)}
+a{color:var(--accent);text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.75rem 2rem;padding-top:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none;transition:color .2s}
+nav a:hover{color:var(--accent)}
+section,header{padding-top:5rem;padding-bottom:5rem;border-bottom:1px solid var(--line)}
+.split{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:800px){.split{grid-template-columns:5fr 7fr;gap:4rem}.flip>figure{order:-1}.flip{grid-template-columns:7fr 5fr}}
+header p{font-size:1.25rem;margin-top:1.5rem}
+figure{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-height:12rem}
+img{display:block;width:100%;height:auto}
+figcaption{padding:.75rem 1rem;font-size:.875rem;color:var(--mute)}
+.range{display:grid;gap:4rem}
+article{border-top:1px solid var(--ink);padding-top:1.5rem}
+article figure{margin-top:1.5rem}
+article figure img{transition:transform .5s}
+article figure:hover img{transform:scale(1.02)}
+@media(min-width:800px){.range{grid-template-columns:repeat(12,1fr);column-gap:2rem}.w7{grid-column:span 7}.w5{grid-column:span 5}.w12{grid-column:span 12}}
+ul{list-style:none;padding:0;margin-top:1rem}
+li{padding:.5rem 0;border-bottom:1px solid var(--line)}
+footer{padding-top:3rem;padding-bottom:3rem;font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+nav{position:sticky;top:0;z-index:2;max-width:none;justify-content:center;background:var(--bg)}
+section[id]{scroll-margin-top:4rem}
+header.split{max-width:none;padding-left:max(1.5rem,calc((100% - 69rem)/2));padding-right:max(1.5rem,calc((100% - 69rem)/2));background:#0c2538;color:#eef6fb}
+header p{color:#b9d3e4}
+header figure{background:#143650;border-color:#2c5674}
+header figcaption{color:#b9d3e4}
+h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--accent);margin-top:.9rem}
+figure{box-shadow:0 0 0 6px var(--card);transition:border-color .25s}
+figure:hover{border-color:var(--accent)}
+li{transition:padding .25s,color .25s}
+li:hover{padding-left:.5rem;color:var(--accent)}
+.news li{display:grid;gap:.25rem 2rem;padding:1.5rem 0}
+.news time{color:var(--mute);font-size:.9rem}
+.news a{font:500 1.35rem/1.3 "Playfair Display",Georgia,serif}
+@media(min-width:800px){.news li{grid-template-columns:11rem 1fr}}
+</style>
+</head>
+<body>
+<nav class="wrap" aria-label="Sections"><a href="#founders">Founders</a><a href="#range">The cars</a><a href="#t80">The T80</a><a href="#news">News</a></nav>
+<main>
+<header class="wrap split">
+<div><h1>The history of Mercedes-Benz</h1>
+<p>From the 1886 Benz Patent-Motorwagen to today’s Formula 1 racers. A school project by Ibrahim Hamzat Yangora.</p></div>
+<figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8470.PNG" alt="The first Benz production car(Patent-Motorwagen)"><figcaption>MERCEDES BENZ FIRST PPRODUCTION CAR</figcaption></figure>
+</header>
+
+<section class="wrap">
+<h2>One of the world’s oldest carmakers</h2>
+<p>Mercedes-Benz was formed in 1926, when Benz &amp; Cie., founded by Carl Benz, merged with Daimler-Motoren-Gesellschaft, founded by Gottlieb Daimler. Its roots go back to the 1886 Patent-Motorwagen, widely recognised as the first practical automobile with an internal combustion engine. The company has since been known for engineering, luxury, performance and motorsport, and has moved into greener technology.</p>
+</section>
+
+<section class="wrap" id="founders">
+<div class="split"><div><h2>Carl Benz, the founder</h2>
+<p>Born in Mühlburg, Germany, Carl Friedrich Benz lost his father, a locomotive driver, at two years old. His mother worked hard to give him a good education. He showed an early gift for mechanics and graduated in mechanical engineering from the Karlsruhe Polytechnic in 1864.</p></div>
+<figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8471.PNG" alt="Portrait of Carl Benz" ><figcaption> CARL BENZ</figcaption></figure></div>
+<div class="split flip" style="margin-top:5rem"><div><h2>Wilhelm Maybach, the engineering wizard</h2>
+<p>Born in Heilbronn in 1846, Maybach was Gottlieb Daimler’s close collaborator. He played a crucial role in developing the internal combustion engine and designed some of the earliest automobiles, including the first Mercedes models.</p></div>
+<figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8469.PNG" alt="Portrait of Wilhelm Maybach the engineering wizard"><figcaption>WILHEIM MAYBACH</figcaption></figure></div>
+</section>
+
+<section class="wrap" id="range">
+<h2>The cars</h2>
+<div class="range">
+<article class="w7"><h3>Sports cars</h3><p>Built for agility and spirited driving: usually light two-seaters that put handling and acceleration ahead of space. Mercedes-AMG engineers the performance line.</p><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8472.PNG" alt="Mercedes-Benz sport car" loading="lazy"><figcaption>MERCEDES BENZ SPORT CAR</figcaption></figure></article>
+<article class="w5"><h3>Supercars</h3><p>Street-legal cars with track-like power and handling, plus exclusivity. They are typically low, mid-engined and have a low centre of gravity.</p><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8475.PNG" alt="Mercedes-Benz supercar" loading="lazy"><figcaption>MERCEDES BENZ SUPER CAR</figcaption></figure></article>
+<article class="w5"><h3>Hypercars</h3><p>The peak of engineering: often over 200 mph, 0–60 in under 3 seconds, carbon fibre, hybrid power and prices above $1 million.</p><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8473.PNG" alt="Mercedes-Benz hypercar" loading="lazy"><figcaption>MERCEDES BENZ HYPER CAR</figcaption></figure></article>
+<article class="w7"><h3>Formula 1</h3><p>The Mercedes-AMG Petronas F1 Team races cars with carbon-fibre chassis and hybrid power units. Petronas is the team’s title partner.</p><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8476.PNG" alt="Mercedes Formula 1 logo" loading="lazy"><figcaption>MERCEDES BENZ FORMULA 1 TEAM</figcaption></figure></article>
+<article class="w7"><h3>Luxury and Maybach</h3><p>Premium materials, advanced safety and infotainment, and powerful engines. Maybach is the company’s top luxury brand.</p><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8477.PNG" alt="Maybach logo" loading="lazy"><figcaption>MERCEDES BENZ LUXURY COMPANY LOGO(MAYBACH)</figcaption></figure></article>
+<article class="w5"><h3>Black Series</h3><p>Track-focused AMG models with more power and less weight. The line began in 2006 with the SLK 55 AMG and grew to six models.</p><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8479.PNG" alt="Mercedes-AMG Black Series car" loading="lazy"><figcaption>MERCEDES BENZ BLACK SERIES CARS</figcaption></figure></article>
+<article class="w12 split"><div><h3>SUVs</h3><ul><li>GLA: compact and agile for city driving</li><li>GLB: roomier, with an optional third row</li><li>GLC: mid-size, balanced for families</li><li>GLE: larger, with more technology and luxury</li><li>GLS: the flagship full-size SUV</li><li>G-Class: the rugged “G-Wagen” off-roader</li></ul></div><figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8481.PNG" alt="Mercedes-Benz SUV" loading="lazy"><figcaption>MERCEDES BENZ SUV</figcaption></figure></article>
+</div>
+</section>
+
+<section class="wrap split flip" id="t80">
+<div><h2>The T80, built for a record</h2>
+<p>Designed by Ferdinand Porsche from 1937, this six-wheeled machine used a huge aircraft-derived V12. Racing driver Hans Stuck championed it, and Adolf Hitler’s government backed it as propaganda for German technology. The target rose from 550 km/h to 750 km/h, but the war meant it never made its record attempt.</p></div>
+<figure><img src="C:\Users\DELL\Downloads\benz project\IMG_8480.PNG" alt="The Mercedes-Benz T80" loading="lazy"><figcaption>MERCEDES BENZ T80</figcaption></figure>
+</section>
+<section class="wrap news" id="news"><h2>Latest news</h2><ul><li><time datetime="2026-12-08">8 December 2026</time><div><a href="https://media.mbusa.com/vehicles">Electric AMG C 53 sedan revealed</a><p>Mercedes-AMG showed a new all-electric performance sedan.</p></div></li><li><time datetime="2026-12-05">5 December 2026</time><div><a href="https://www.bloomberg.com/news/articles/2026-12-05/mercedes-reaches-deal-to-end-35-hour-week-keep-plants-open">Deal to keep German plants open</a><p>A tentative labour deal: over €7 billion of investment, with staff working 2.5 extra hours a week without extra pay.</p></div></li><li><time datetime="2026-12-01">1 December 2026</time><div><a href="https://media.mbusa.com/all-corporate-news-media">Meta AI glasses are coming to the car</a><p>Mercedes-Benz says it will be the first carmaker to build them into the in-car experience.</p></div></li><li><time datetime="2026-11-23">23 November 2026</time><div><a href="https://media.mbusa.com/vehicles">The all-new GLA</a><p>The compact SUV combines sporty design, new technology and everyday practicality.</p></div></li><li><time datetime="2026-09-10">10 September 2026</time><div><a href="https://go.mercedes-benz.com/A-CLE">Mercedes-AMG CLE 646 Spezialanfertigung</a><p>A hand-built, rear-wheel-drive coupé with a 4.0-litre twin-turbo V8 making 646 PS (637 hp). Spezialanfertigung means “custom-made”. Only 30 will be built, and all are already sold.</p></div></li></ul><p>Checked 28 December 2026.</p></section>
+</main>
+<footer class="wrap"><p>Ibrahim Hamzat Yangora · <a href="https://www.freecodecamp.org/certification/ibrahimyangora/responsive-web-design">View my Responsive Web Design certificate</a></p></footer>
+</body>
+</html>
